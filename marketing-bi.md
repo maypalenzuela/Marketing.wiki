@@ -1,0 +1,1 @@
+marketing bi[marketing bi](https://es.drvsistemas.com/big-data-marketing-dashboards-marketing-bi/)
